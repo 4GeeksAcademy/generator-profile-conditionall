@@ -6,22 +6,17 @@ import "../style/index.css";
 function render(variables = {}) {
   console.log("These are the current variables: ", variables); // print on the console
 
-  // 1. Lógica para la portada (Cover)
   let cover = `<div class="cover"><img src="${variables.background}" /></div>`;
   if (variables.includeCover == false) cover = "<div class='cover'></div>";
 
-  // 2. Lógica para los nombres (Si es null, sale tu nombre)
   let name = variables.name === null ? "Alberto" : variables.name;
   let lastName = variables.lastName === null ? "Oliveira" : variables.lastName;
 
-  // 3. Lógica para el Rol
   let role = variables.role === null ? "Full Stack Developer" : variables.role;
 
-  // 4. Lógica para la Ubicación
   let city = variables.city === null ? "Laoag" : variables.city;
   let country = variables.country === null ? "Philippines" : variables.country;
 
-  // 5. Lógica para las Redes Sociales (Usernames)
   let twitter =
     variables.twitter === null ? "4geeksacademy" : variables.twitter;
   let github = variables.github === null ? "4geeksacademy" : variables.github;
